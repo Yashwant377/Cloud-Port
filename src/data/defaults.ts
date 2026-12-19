@@ -589,7 +589,7 @@ export function defaultContent(): Content {
         "Yashwant Kumar Mahto, AWS, OCI, Cloud, DevOps, Networking, Cybersecurity, Terraform, Docker, Bhopal",
     },
     db: {
-      endpoint: "https://ep-jolly-sky-bie3rvay-pooler.c-5.ap-southeast-1.aws.neon.tech",
+      endpoint: "https://ep-lucky-unit-biubdh0t-pooler.c-5.ap-southeast-1.aws.neon.tech",
       apiKey: "",
       connectionString: "",
       web3formsKey: "",
